@@ -1,0 +1,2 @@
+# amberlight-for-claude-
+idk
